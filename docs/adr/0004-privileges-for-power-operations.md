@@ -1,0 +1,3 @@
+# Privileges for power operations
+
+Shutting down, restarting and suspending usually need authorization that an SSH session does not have. By default Sentinel hands the terminal to `ssh` so the user types the `sudo` password directly to `sudo`; Sentinel never sees or stores it. Power setup may additionally install a permanent rule limited to those three operations for the connecting user, only with explicit approval. We rejected password-only, which asks on every operation, and rule-only, which requires changing the host before anything works. The accepted risk of the rule is that anyone with access to that SSH account can power the host off without a password.

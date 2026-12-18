@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="801" height="244" viewBox="0 0 801 244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect width="801" height="244" rx="8" fill="#0f1115"/>
+<text x="22.4" y="27" fill="#58a6ff" textLength="58.8" lengthAdjust="spacingAndGlyphs">homelab</text>
+<text x="89.6" y="27" fill="#f85149" textLength="109.2" lengthAdjust="spacingAndGlyphs">● unreachable</text>
+<text x="232.4" y="27" fill="#c9d1d9" textLength="100.8" lengthAdjust="spacingAndGlyphs">[1] Overview</text>
+<text x="350.0" y="27" fill="#6e7681" textLength="117.6" lengthAdjust="spacingAndGlyphs">[2] Containers</text>
+<text x="484.4" y="27" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">[3] Power</text>
+<text x="22.4" y="45" fill="#6e7681" textLength="478.8" lengthAdjust="spacingAndGlyphs">ssh: connect to host homelab port 22: Operation timed out</text>
+<text x="22.4" y="63" fill="#d29922" textLength="403.2" lengthAdjust="spacingAndGlyphs">homelab is not answering. It may be powered off.</text>
+<text x="22.4" y="99" fill="#58a6ff" textLength="151.2" lengthAdjust="spacingAndGlyphs" font-weight="bold">&gt; Power on homelab</text>
+<text x="198.8" y="99" fill="#58a6ff" textLength="100.8" lengthAdjust="spacingAndGlyphs" font-weight="bold">(enter or o)</text>
+<text x="39.2" y="117" fill="#6e7681" textLength="453.6" lengthAdjust="spacingAndGlyphs">Sends a Wake-on-LAN signal and waits for it to answer.</text>
+<text x="22.4" y="171" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">c connect</text>
+<text x="114.8" y="171" fill="#6e7681" textLength="84.0" lengthAdjust="spacingAndGlyphs">o power on</text>
+<text x="215.6" y="171" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">esc hosts</text>
+<text x="308.0" y="171" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs">q quit</text>
+</svg>

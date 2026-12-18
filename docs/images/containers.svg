@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="801" height="352" viewBox="0 0 801 352" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect width="801" height="352" rx="8" fill="#0f1115"/>
+<text x="22.4" y="27" fill="#58a6ff" textLength="58.8" lengthAdjust="spacingAndGlyphs">homelab</text>
+<text x="89.6" y="27" fill="#3fb950" textLength="92.4" lengthAdjust="spacingAndGlyphs">● connected</text>
+<text x="215.6" y="27" fill="#6e7681" textLength="100.8" lengthAdjust="spacingAndGlyphs">[1] Overview</text>
+<text x="333.2" y="27" fill="#c9d1d9" textLength="117.6" lengthAdjust="spacingAndGlyphs">[2] Containers</text>
+<text x="467.6" y="27" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">[3] Power</text>
+<text x="39.2" y="63" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">NAME</text>
+<text x="383.6" y="63" fill="#6e7681" textLength="42.0" lengthAdjust="spacingAndGlyphs">STATE</text>
+<text x="484.4" y="63" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs">HEALTH</text>
+<text x="576.8" y="63" fill="#6e7681" textLength="25.2" lengthAdjust="spacingAndGlyphs">CPU</text>
+<text x="652.4" y="63" fill="#6e7681" textLength="25.2" lengthAdjust="spacingAndGlyphs">MEM</text>
+<text x="22.4" y="81" fill="#58a6ff" textLength="42.0" lengthAdjust="spacingAndGlyphs" font-weight="bold">&gt; api</text>
+<text x="383.6" y="81" fill="#58a6ff" textLength="58.8" lengthAdjust="spacingAndGlyphs" font-weight="bold">running</text>
+<text x="484.4" y="81" fill="#58a6ff" textLength="58.8" lengthAdjust="spacingAndGlyphs" font-weight="bold">healthy</text>
+<text x="576.8" y="81" fill="#58a6ff" textLength="42.0" lengthAdjust="spacingAndGlyphs" font-weight="bold">1.20%</text>
+<text x="652.4" y="81" fill="#58a6ff" textLength="50.4" lengthAdjust="spacingAndGlyphs" font-weight="bold">214MiB</text>
+<text x="39.2" y="99" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">postgres</text>
+<text x="383.6" y="99" fill="#c9d1d9" textLength="58.8" lengthAdjust="spacingAndGlyphs">running</text>
+<text x="484.4" y="99" fill="#c9d1d9" textLength="58.8" lengthAdjust="spacingAndGlyphs">healthy</text>
+<text x="576.8" y="99" fill="#c9d1d9" textLength="42.0" lengthAdjust="spacingAndGlyphs">3.52%</text>
+<text x="652.4" y="99" fill="#c9d1d9" textLength="50.4" lengthAdjust="spacingAndGlyphs">512MiB</text>
+<text x="39.2" y="117" fill="#c9d1d9" textLength="42.0" lengthAdjust="spacingAndGlyphs">redis</text>
+<text x="383.6" y="117" fill="#c9d1d9" textLength="58.8" lengthAdjust="spacingAndGlyphs">running</text>
+<text x="484.4" y="117" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">-</text>
+<text x="576.8" y="117" fill="#c9d1d9" textLength="42.0" lengthAdjust="spacingAndGlyphs">0.54%</text>
+<text x="652.4" y="117" fill="#c9d1d9" textLength="58.8" lengthAdjust="spacingAndGlyphs">12.6MiB</text>
+<text x="39.2" y="135" fill="#c9d1d9" textLength="109.2" lengthAdjust="spacingAndGlyphs">reverse-proxy</text>
+<text x="383.6" y="135" fill="#c9d1d9" textLength="58.8" lengthAdjust="spacingAndGlyphs">running</text>
+<text x="484.4" y="135" fill="#c9d1d9" textLength="58.8" lengthAdjust="spacingAndGlyphs">healthy</text>
+<text x="576.8" y="135" fill="#c9d1d9" textLength="42.0" lengthAdjust="spacingAndGlyphs">0.10%</text>
+<text x="652.4" y="135" fill="#c9d1d9" textLength="42.0" lengthAdjust="spacingAndGlyphs">48MiB</text>
+<text x="39.2" y="153" fill="#c9d1d9" textLength="50.4" lengthAdjust="spacingAndGlyphs">worker</text>
+<text x="383.6" y="153" fill="#c9d1d9" textLength="84.0" lengthAdjust="spacingAndGlyphs">restarting</text>
+<text x="484.4" y="153" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">-</text>
+<text x="576.8" y="153" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">-</text>
+<text x="652.4" y="153" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">-</text>
+<text x="39.2" y="171" fill="#c9d1d9" textLength="50.4" lengthAdjust="spacingAndGlyphs">backup</text>
+<text x="383.6" y="171" fill="#c9d1d9" textLength="50.4" lengthAdjust="spacingAndGlyphs">exited</text>
+<text x="484.4" y="171" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">-</text>
+<text x="576.8" y="171" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">-</text>
+<text x="652.4" y="171" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">-</text>
+<text x="22.4" y="279" fill="#6e7681" textLength="84.0" lengthAdjust="spacingAndGlyphs">enter logs</text>
+<text x="123.2" y="279" fill="#6e7681" textLength="58.8" lengthAdjust="spacingAndGlyphs">s start</text>
+<text x="198.8" y="279" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs">x stop</text>
+<text x="266.0" y="279" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">r restart</text>
+<text x="358.4" y="279" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">/ filter</text>
+<text x="442.4" y="279" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">esc hosts</text>
+<text x="534.8" y="279" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs">q quit</text>
+</svg>

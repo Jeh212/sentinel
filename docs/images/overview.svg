@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="801" height="424" viewBox="0 0 801 424" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect width="801" height="424" rx="8" fill="#0f1115"/>
+<text x="22.4" y="27" fill="#58a6ff" textLength="58.8" lengthAdjust="spacingAndGlyphs">homelab</text>
+<text x="89.6" y="27" fill="#3fb950" textLength="92.4" lengthAdjust="spacingAndGlyphs">● connected</text>
+<text x="215.6" y="27" fill="#c9d1d9" textLength="100.8" lengthAdjust="spacingAndGlyphs">[1] Overview</text>
+<text x="333.2" y="27" fill="#6e7681" textLength="117.6" lengthAdjust="spacingAndGlyphs">[2] Containers</text>
+<text x="467.6" y="27" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">[3] Power</text>
+<text x="22.4" y="63" fill="#ffffff" textLength="67.2" lengthAdjust="spacingAndGlyphs">Hostname</text>
+<text x="106.4" y="63" fill="#ffffff" textLength="58.8" lengthAdjust="spacingAndGlyphs">homelab</text>
+<text x="22.4" y="81" fill="#ffffff" textLength="50.4" lengthAdjust="spacingAndGlyphs">System</text>
+<text x="106.4" y="81" fill="#ffffff" textLength="134.4" lengthAdjust="spacingAndGlyphs">Ubuntu 26.04 LTS</text>
+<text x="22.4" y="99" fill="#ffffff" textLength="50.4" lengthAdjust="spacingAndGlyphs">Uptime</text>
+<text x="106.4" y="99" fill="#ffffff" textLength="67.2" lengthAdjust="spacingAndGlyphs">4d 3h 2m</text>
+<text x="22.4" y="117" fill="#ffffff" textLength="33.6" lengthAdjust="spacingAndGlyphs">Load</text>
+<text x="106.4" y="117" fill="#ffffff" textLength="33.6" lengthAdjust="spacingAndGlyphs">0.62</text>
+<text x="156.8" y="117" fill="#ffffff" textLength="33.6" lengthAdjust="spacingAndGlyphs">0.48</text>
+<text x="207.2" y="117" fill="#ffffff" textLength="33.6" lengthAdjust="spacingAndGlyphs">0.41</text>
+<text x="22.4" y="135" fill="#ffffff" textLength="25.2" lengthAdjust="spacingAndGlyphs">CPU</text>
+<text x="106.4" y="135" fill="#ffffff" textLength="168.0" lengthAdjust="spacingAndGlyphs">█████░░░░░░░░░░░░░░░</text>
+<text x="291.2" y="135" fill="#ffffff" textLength="25.2" lengthAdjust="spacingAndGlyphs">23%</text>
+<text x="22.4" y="153" fill="#ffffff" textLength="50.4" lengthAdjust="spacingAndGlyphs">Memory</text>
+<text x="106.4" y="153" fill="#ffffff" textLength="168.0" lengthAdjust="spacingAndGlyphs">███████░░░░░░░░░░░░░</text>
+<text x="291.2" y="153" fill="#ffffff" textLength="25.2" lengthAdjust="spacingAndGlyphs">35%</text>
+<text x="333.2" y="153" fill="#ffffff" textLength="159.6" lengthAdjust="spacingAndGlyphs">10.9 GiB / 31.3 GiB</text>
+<text x="22.4" y="171" fill="#ffffff" textLength="33.6" lengthAdjust="spacingAndGlyphs">Swap</text>
+<text x="106.4" y="171" fill="#ffffff" textLength="168.0" lengthAdjust="spacingAndGlyphs">░░░░░░░░░░░░░░░░░░░░</text>
+<text x="299.6" y="171" fill="#ffffff" textLength="16.8" lengthAdjust="spacingAndGlyphs">2%</text>
+<text x="333.2" y="171" fill="#ffffff" textLength="142.8" lengthAdjust="spacingAndGlyphs">102 MiB / 4.0 GiB</text>
+<text x="22.4" y="207" fill="#6e7681" textLength="92.4" lengthAdjust="spacingAndGlyphs">Filesystems</text>
+<text x="22.4" y="225" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">/</text>
+<text x="207.2" y="225" fill="#c9d1d9" textLength="168.0" lengthAdjust="spacingAndGlyphs">████████░░░░░░░░░░░░</text>
+<text x="392.0" y="225" fill="#c9d1d9" textLength="25.2" lengthAdjust="spacingAndGlyphs">40%</text>
+<text x="434.0" y="225" fill="#c9d1d9" textLength="142.8" lengthAdjust="spacingAndGlyphs">187 GiB / 467 GiB</text>
+<text x="22.4" y="243" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">/boot/efi</text>
+<text x="207.2" y="243" fill="#c9d1d9" textLength="168.0" lengthAdjust="spacingAndGlyphs">░░░░░░░░░░░░░░░░░░░░</text>
+<text x="400.4" y="243" fill="#c9d1d9" textLength="16.8" lengthAdjust="spacingAndGlyphs">1%</text>
+<text x="434.0" y="243" fill="#c9d1d9" textLength="142.8" lengthAdjust="spacingAndGlyphs">6.4 MiB / 1.0 GiB</text>
+<text x="22.4" y="261" fill="#f85149" textLength="84.0" lengthAdjust="spacingAndGlyphs">/srv/media</text>
+<text x="207.2" y="261" fill="#f85149" textLength="168.0" lengthAdjust="spacingAndGlyphs">██████████████████░░</text>
+<text x="392.0" y="261" fill="#f85149" textLength="25.2" lengthAdjust="spacingAndGlyphs">92%</text>
+<text x="434.0" y="261" fill="#f85149" textLength="142.8" lengthAdjust="spacingAndGlyphs">1.6 TiB / 1.8 TiB</text>
+<text x="22.4" y="351" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">esc hosts</text>
+<text x="114.8" y="351" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs">q quit</text>
+</svg>

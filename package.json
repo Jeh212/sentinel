@@ -1,0 +1,29 @@
+{
+  "name": "sentinel",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "sentinel": "src/main.ts"
+  },
+  "scripts": {
+    "start": "bun src/main.ts",
+    "test": "bun test tests/unit tests/tui",
+    "test:integration": "bun test tests/integration --timeout 120000",
+    "typecheck": "tsc --noEmit",
+    "screenshots": "bun scripts/screenshots.tsx",
+    "build": "bun build --compile src/main.ts --outfile dist/sentinel"
+  },
+  "dependencies": {
+    "@opentui/core": "0.9.19",
+    "@opentui/react": "0.9.19",
+    "react": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/bun": "1.4.5",
+    "@types/react": "19.3.4",
+    "typescript": "7.1.2"
+  }
+}

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="801" height="406" viewBox="0 0 801 406" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect width="801" height="406" rx="8" fill="#0f1115"/>
+<text x="22.4" y="27" fill="#58a6ff" textLength="58.8" lengthAdjust="spacingAndGlyphs">homelab</text>
+<text x="89.6" y="27" fill="#3fb950" textLength="92.4" lengthAdjust="spacingAndGlyphs">● connected</text>
+<text x="215.6" y="27" fill="#6e7681" textLength="100.8" lengthAdjust="spacingAndGlyphs">[1] Overview</text>
+<text x="333.2" y="27" fill="#6e7681" textLength="117.6" lengthAdjust="spacingAndGlyphs">[2] Containers</text>
+<text x="467.6" y="27" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">[3] Power</text>
+<text x="22.4" y="63" fill="#ffffff" textLength="100.8" lengthAdjust="spacingAndGlyphs">Availability</text>
+<text x="156.8" y="63" fill="#ffffff" textLength="75.6" lengthAdjust="spacingAndGlyphs">reachable</text>
+<text x="22.4" y="81" fill="#ffffff" textLength="117.6" lengthAdjust="spacingAndGlyphs">Last connected</text>
+<text x="156.8" y="81" fill="#ffffff" textLength="184.8" lengthAdjust="spacingAndGlyphs">1/15/2026, 10:30:00 AM</text>
+<text x="22.4" y="99" fill="#ffffff" textLength="50.4" lengthAdjust="spacingAndGlyphs">Uptime</text>
+<text x="156.8" y="99" fill="#ffffff" textLength="67.2" lengthAdjust="spacingAndGlyphs">4d 3h 2m</text>
+<text x="22.4" y="117" fill="#ffffff" textLength="92.4" lengthAdjust="spacingAndGlyphs">Wake-on-LAN</text>
+<text x="156.8" y="117" fill="#ffffff" textLength="252.0" lengthAdjust="spacingAndGlyphs">configured (aa:bb:cc:dd:ee:ff)</text>
+<text x="22.4" y="135" fill="#ffffff" textLength="109.2" lengthAdjust="spacingAndGlyphs">Wake strategy</text>
+<text x="156.8" y="135" fill="#ffffff" textLength="210.0" lengthAdjust="spacingAndGlyphs">direct, same network only</text>
+<text x="22.4" y="171" fill="#58a6ff" textLength="25.2" lengthAdjust="spacingAndGlyphs" font-weight="bold">&gt; o</text>
+<text x="64.4" y="171" fill="#58a6ff" textLength="67.2" lengthAdjust="spacingAndGlyphs" font-weight="bold">Power on</text>
+<text x="39.2" y="189" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">p</text>
+<text x="64.4" y="189" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs">Shut down</text>
+<text x="165.2" y="189" fill="#c9d1d9" textLength="310.8" lengthAdjust="spacingAndGlyphs">available, asks for the sudo password</text>
+<text x="39.2" y="207" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">r</text>
+<text x="64.4" y="207" fill="#c9d1d9" textLength="58.8" lengthAdjust="spacingAndGlyphs">Restart</text>
+<text x="165.2" y="207" fill="#c9d1d9" textLength="310.8" lengthAdjust="spacingAndGlyphs">available, asks for the sudo password</text>
+<text x="39.2" y="225" fill="#6e7681" textLength="8.4" lengthAdjust="spacingAndGlyphs">z</text>
+<text x="64.4" y="225" fill="#6e7681" textLength="58.8" lengthAdjust="spacingAndGlyphs">Suspend</text>
+<text x="165.2" y="225" fill="#6e7681" textLength="201.6" lengthAdjust="spacingAndGlyphs">unavailable on this host</text>
+<text x="39.2" y="243" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">u</text>
+<text x="64.4" y="243" fill="#c9d1d9" textLength="50.4" lengthAdjust="spacingAndGlyphs">Set up</text>
+<text x="39.2" y="261" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">d</text>
+<text x="64.4" y="261" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs">Diagnose</text>
+<text x="22.4" y="297" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">↑↓ select</text>
+<text x="114.8" y="297" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">enter run</text>
+<text x="22.4" y="333" fill="#6e7681" textLength="75.6" lengthAdjust="spacingAndGlyphs">esc hosts</text>
+<text x="114.8" y="333" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs">q quit</text>
+</svg>
