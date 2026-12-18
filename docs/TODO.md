@@ -28,7 +28,8 @@ wake. The cause is not confirmed.
 ## 2. Verify what was never run for real
 
 - [ ] `sentinel power restart <alias>` (sudo password, then comes back).
-- [ ] Start, stop and restart on a container that may safely go down.
+- [ ] Start, stop and restart on a real container that may safely go down (CI
+      already covers a throwaway one).
 - [ ] Check the screens in your own terminal, including a mouse click on a
       power action.
 - [ ] Unplug the network briefly and watch it reconnect.

@@ -13,7 +13,7 @@
     "test:integration": "bun test tests/integration --timeout 120000",
     "typecheck": "tsc --noEmit",
     "screenshots": "bun scripts/screenshots.tsx",
-    "build": "bun build --compile src/main.ts --outfile dist/sentinel"
+    "build": "bun build --compile --define 'process.env.OPENTUI_LIBC=\"glibc\"' src/main.ts --outfile dist/sentinel"
   },
   "dependencies": {
     "@opentui/core": "0.9.19",

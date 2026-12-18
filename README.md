@@ -168,10 +168,12 @@ An invalid file is reported and left untouched.
 ## Status and limitations
 
 Verified: metrics, container listing and logs against an Ubuntu host from a
-macOS client; power orchestration and the interface with simulated hosts.
+macOS client; container start/stop/restart and the connection against disposable
+Ubuntu and Debian containers in CI; power orchestration and the interface with
+simulated hosts.
 
 **Not yet verified on real hardware:** waking, shutting down or restarting a
-machine, a wake relay, container start/stop/restart, a Linux client.
+machine, a wake relay, a Linux client used by a person.
 Open items are in [docs/TODO.md](docs/TODO.md).
 
 Not included: fleet dashboard, metric history, Compose grouping, container
