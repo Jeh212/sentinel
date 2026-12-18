@@ -1,0 +1,1 @@
+{"name":"prototype-terminal-handover","private":true,"type":"module","scripts":{"start":"bun main.tsx"},"dependencies":{"@opentui/core":"0.9.19","@opentui/react":"0.9.19","bun":"1.4.5","react":"19.3.1"}}
