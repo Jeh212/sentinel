@@ -37,7 +37,7 @@ wake. The cause is not confirmed.
 
 ## 3. Publish
 
-- [ ] Get CI green, including the integration tests.
+- [x] Get CI green, including the integration tests.
 - [ ] Review and merge the pull request.
 - [ ] Tag `v0.1.0` to publish binaries (this makes them public).
 
