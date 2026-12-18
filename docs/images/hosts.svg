@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="801" height="280" viewBox="0 0 801 280" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">
+<rect width="801" height="280" rx="8" fill="#0f1115"/>
+<text x="22.4" y="27" fill="#58a6ff" textLength="67.2" lengthAdjust="spacingAndGlyphs" font-weight="bold">Sentinel</text>
+<text x="39.2" y="63" fill="#6e7681" textLength="33.6" lengthAdjust="spacingAndGlyphs">HOST</text>
+<text x="249.2" y="63" fill="#6e7681" textLength="92.4" lengthAdjust="spacingAndGlyphs">DESTINATION</text>
+<text x="22.4" y="81" fill="#58a6ff" textLength="75.6" lengthAdjust="spacingAndGlyphs" font-weight="bold">&gt; homelab</text>
+<text x="249.2" y="81" fill="#58a6ff" textLength="58.8" lengthAdjust="spacingAndGlyphs" font-weight="bold">homelab</text>
+<text x="39.2" y="99" fill="#c9d1d9" textLength="100.8" lengthAdjust="spacingAndGlyphs">raspberry-pi</text>
+<text x="249.2" y="99" fill="#c9d1d9" textLength="126.0" lengthAdjust="spacingAndGlyphs">pi@192.168.1.20</text>
+<text x="39.2" y="117" fill="#c9d1d9" textLength="92.4" lengthAdjust="spacingAndGlyphs">workstation</text>
+<text x="249.2" y="117" fill="#c9d1d9" textLength="92.4" lengthAdjust="spacingAndGlyphs">workstation</text>
+<text x="22.4" y="243" fill="#6e7681" textLength="84.0" lengthAdjust="spacingAndGlyphs">enter open</text>
+<text x="123.2" y="243" fill="#6e7681" textLength="42.0" lengthAdjust="spacingAndGlyphs">a add</text>
+<text x="182.0" y="243" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">d remove</text>
+<text x="266.0" y="243" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs">w wake</text>
+<text x="333.2" y="243" fill="#6e7681" textLength="67.2" lengthAdjust="spacingAndGlyphs">/ filter</text>
+<text x="417.2" y="243" fill="#6e7681" textLength="50.4" lengthAdjust="spacingAndGlyphs">q quit</text>
+</svg>
